@@ -1,3 +1,4 @@
+import apache_beam as beam
 csv_path="gs://data-bucket-sharvik/employees new.csv"
 table_id='project-a069533b-6ad2-4767-b24.sample_data.employee_new'
 BQ_SCHEMA = {
